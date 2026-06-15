@@ -1,4 +1,4 @@
-# 2D Pen Plotter (Çizim Robotu) 🤖✍️
+# 2D Pen Plotter (Çizim Robotu)
 
 Bu proje, bilgisayar ortamında hazırlanan vektörel çizimleri (SVG) G-Code formatına dönüştürerek hassas bir şekilde kağıda aktaran, Arduino tabanlı bir **2D Çizim Makinesi (Pen Plotter)** projesidir. Proje, hem gömülü yazılım (embedded systems) hem de hassas mekanik kalibrasyon süreçlerini içermektedir.
 
